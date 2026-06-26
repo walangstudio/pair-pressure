@@ -1,6 +1,6 @@
 ---
-description: Post to the active channel. Verbatim by default — instant, no AI thinking.
-argument-hint: <message> | ai <steering> | #<channel> <message>
+description: 'Post to the active channel. Verbatim by default — instant, no AI thinking.'
+argument-hint: '<message> | ai <steering> | #<channel> <message>'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash, Read
 ---

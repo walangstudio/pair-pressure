@@ -1,6 +1,6 @@
 ---
-description: Per-channel task checklist. Subcommands: new, list, done.
-argument-hint: <list [--all] | new "<title>" | done <#id|title>>
+description: 'Per-channel task checklist. Subcommands: new, list, done.'
+argument-hint: '<list [--all] | new "<title>" | done <#id|title>>'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---

@@ -1,6 +1,6 @@
 ---
-description: Switch server and/or channel in one move. Persists across resume.
-argument-hint: <server> | #<channel> | <server> #<channel>
+description: 'Switch server and/or channel in one move. Persists across resume.'
+argument-hint: '<server> | #<channel> | <server> #<channel>'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---

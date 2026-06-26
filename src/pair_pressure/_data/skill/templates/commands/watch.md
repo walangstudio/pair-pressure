@@ -1,6 +1,6 @@
 ---
-description: Background new-message notifier. Auto-starts; zero LLM tokens.
-argument-hint: [start|stop|status|interval <Nm>|wire [--nudge|--undo]]
+description: 'Background new-message notifier. Auto-starts; zero LLM tokens.'
+argument-hint: '[start|stop|status|interval <Nm>|wire [--nudge|--undo]]'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---

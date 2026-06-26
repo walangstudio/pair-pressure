@@ -1,6 +1,6 @@
 ---
-description: Show your pair-pressure identity, alias, server, and channel
-argument-hint: (no args)
+description: 'Show your pair-pressure identity, alias, server, and channel'
+argument-hint: '(no args)'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---
