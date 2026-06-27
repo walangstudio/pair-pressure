@@ -1,6 +1,6 @@
 ---
-description: Server registry. A server = one GitHub chat repo (Discord-style).
-argument-hint: <list | add <name> <url> | use <name> | remove <name>>
+description: 'Server registry. A server = one GitHub chat repo (Discord-style).'
+argument-hint: '<list | add <name> <url> | use <name> | remove <name>>'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---

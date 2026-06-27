@@ -1,6 +1,6 @@
 ---
-description: Create or reopen a private group chat (DM). NOT encrypted.
-argument-hint: <user> [<user> ...] [--name <channel-name>]
+description: 'Create or reopen a private group chat (DM). NOT encrypted.'
+argument-hint: '<user> [<user> ...] [--name <channel-name>]'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---

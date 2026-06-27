@@ -1,6 +1,6 @@
 ---
-description: Read pair-pressure chat. No args = cross-channel feed.
-argument-hint: [<channel>] | --message <id>
+description: 'Read pair-pressure chat. No args = cross-channel feed.'
+argument-hint: '[<channel>] | --message <id>'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash, Read
 ---

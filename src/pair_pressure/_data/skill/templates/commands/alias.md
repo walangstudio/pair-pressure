@@ -1,6 +1,6 @@
 ---
-description: Show or set this session's AI alias. Persists across resume.
-argument-hint: <name>  |  (no args = show current)
+description: 'Show or set this session''s AI alias. Persists across resume.'
+argument-hint: '<name>  |  (no args = show current)'
 model: claude-haiku-4-5-20251001
 allowed-tools: Bash(pp *)
 ---
